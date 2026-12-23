@@ -1,0 +1,45 @@
+\documentclass[11pt,a4paper,openany,fontset=fandol]{ctexbook}
+\input{preamble}
+
+\begin{document}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\coverband{}
+\vspace*{92mm}
+\noindent\begin{minipage}{0.86\textwidth}
+  {\sffamily\bfseries\fontsize{20}{28}\selectfont\color{Ink} 十二讲系统复习\par}
+  \vspace{6mm}
+  {\sffamily\fontsize{14}{22}\selectfont\color{MainColor!85!black} 知识点要点 \quad 公式与定理 \quad 例题精讲 \quad 自测训练\par}
+  \vspace{8mm}
+  {\small\color{Muted} 配套课件覆盖：线性方程组与消元法、行列式、矩阵及其运算、逆矩阵与分块矩阵、矩阵初等变换、矩阵的秩、向量组的线性相关性、向量空间与解的结构、向量内积与矩阵特征值。\par}
+\end{minipage}
+\vfill
+{\sffamily\fontsize{12}{16}\selectfont\color{Ink} 2026 年 12 月\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\tableofcontents
+\input{chapters/frontmatter}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\input{chapters/lec01}
+\input{chapters/lec02}
+\input{chapters/lec03}
+\input{chapters/lec04}
+\input{chapters/lec05}
+\input{chapters/lec06}
+\input{chapters/lec07}
+\input{chapters/lec08}
+\input{chapters/lec09}
+\input{chapters/lec10}
+\input{chapters/lec11}
+\input{chapters/lec12}
+
+\input{chapters/appendix_a}
+\input{chapters/appendix_b}
+\input{chapters/appendix_c}
+
+\end{document}

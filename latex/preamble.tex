@@ -1,0 +1,143 @@
+\usepackage[a4paper,top=25mm,bottom=23mm,left=22mm,right=20mm,headheight=22pt,headsep=5mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,bm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{booktabs,longtable,array,ragged2e}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage{microtype}
+\usepackage[hidelinks,unicode,bookmarksnumbered=false]{hyperref}
+
+\linespread{1.18}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{2.6em}
+\widowpenalty=10000
+\clubpenalty=10000
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{0}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.70}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.78}
+
+\definecolor{Ink}{HTML}{1F2937}
+\definecolor{Muted}{HTML}{6B7280}
+\definecolor{Paper}{HTML}{FBFBFA}
+\definecolor{Rule}{HTML}{D1D5DB}
+\definecolor{MainColor}{HTML}{0F766E}
+\definecolor{FormulaColor}{HTML}{1D4ED8}
+\definecolor{MethodColor}{HTML}{6D28D9}
+\definecolor{ExampleColor}{HTML}{B45309}
+\definecolor{WarnColor}{HTML}{B91C1C}
+\definecolor{NoteColor}{HTML}{4B5563}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=MainColor,
+  urlcolor=FormulaColor,
+  citecolor=MainColor,
+  pdftitle={线性代数复习资料},
+  pdfsubject={按 lec1 至 lec12 顺序整理的线性代数复习资料},
+  pdfkeywords={线性代数, 行列式, 矩阵, 线性方程组, 向量组, 特征值},
+  pdfcreator={XeLaTeX}
+}
+
+\ctexset{
+  chapter/name={第,讲},
+  chapter/number=\arabic{chapter},
+  chapter/format=\Large\bfseries\sffamily\color{MainColor},
+  chapter/aftername=\quad,
+  chapter/beforeskip=10pt,
+  chapter/afterskip=18pt,
+  section/format=\large\bfseries\sffamily\color{Ink},
+  section/beforeskip=12pt,
+  section/afterskip=6pt,
+  subsection/format=\normalsize\bfseries\sffamily\color{MainColor!88!black},
+  subsection/beforeskip=9pt,
+  subsection/afterskip=4pt
+}
+\setlength{\cftbeforechapskip}{5pt}
+\renewcommand{\cftchapfont}{\bfseries\sffamily}
+\renewcommand{\cftchappagefont}{\bfseries\sffamily}
+\setlength{\cftbeforesecskip}{1.2pt}
+\renewcommand{\cftsecfont}{\small}
+\renewcommand{\cftsecpagefont}{\small}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{Muted}线性代数复习资料}
+\fancyhead[R]{\footnotesize\sffamily\color{Muted}\nouppercase{\leftmark}}
+\fancyfoot[C]{\footnotesize\sffamily\color{Muted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{MainColor!55}\leaders\hrule height \headrulewidth\hfill}}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\footnotesize\sffamily\color{Muted}\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+\captionsetup{font=small,labelfont={bf,sf},labelsep=quad,justification=centering}
+\setlist[itemize]{leftmargin=2em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+
+\tcbset{
+  hbcard/.style={
+    enhanced,breakable,boxrule=0.55pt,arc=1.4mm,
+    left=2.8mm,right=2.8mm,top=1.6mm,bottom=1.6mm,
+    before skip=7pt,after skip=7pt,
+    fonttitle=\sffamily\bfseries,fontupper=\normalsize,
+    coltitle=white,
+    toptitle=0.8mm,bottomtitle=0.8mm,
+    pad at break*=1mm
+  },
+  metabox/.style={
+    enhanced,breakable,boxrule=0pt,leftrule=2.2pt,arc=0mm,
+    colframe=MainColor!62,colback=MainColor!4,
+    left=2.4mm,right=2.4mm,top=1.2mm,bottom=1.2mm,
+    before skip=2pt,after skip=10pt,
+    fontupper=\small
+  }
+}
+\newtcolorbox{keypoints}[1]{hbcard,colframe=MainColor,colback=MainColor!5,colbacktitle=MainColor,title={#1}}
+\newtcolorbox{formula}[1]{hbcard,colframe=FormulaColor,colback=FormulaColor!4,colbacktitle=FormulaColor,title={#1}}
+\newtcolorbox{method}[1]{hbcard,colframe=MethodColor,colback=MethodColor!4,colbacktitle=MethodColor,title={#1}}
+\newtcolorbox{example}[1]{hbcard,colframe=ExampleColor,colback=ExampleColor!4,colbacktitle=ExampleColor,title={#1}}
+\newtcolorbox{caution}[1]{hbcard,colframe=WarnColor,colback=WarnColor!4,colbacktitle=WarnColor,title={#1}}
+\newtcolorbox{note}[1]{hbcard,colframe=NoteColor,colback=NoteColor!4,colbacktitle=NoteColor,title={#1}}
+
+\renewenvironment{quote}{\begin{tcolorbox}[metabox]}{\end{tcolorbox}}
+\providecommand{\tightlist}{\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}}
+
+\newcommand{\coverband}[1]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[MainColor] (current page.north west) rectangle ([yshift=-74mm]current page.north east);
+    \fill[MainColor!9] (current page.south east) circle[radius=58mm];
+    \fill[MainColor!5] ([xshift=-32mm]current page.south east) circle[radius=78mm];
+    \node[anchor=north west,text=white,font=\sffamily\bfseries\fontsize{17}{21}\selectfont]
+      at ([xshift=23mm,yshift=-20mm]current page.north west) {线性代数课程};
+    \node[anchor=north west,text=white,font=\sffamily\bfseries\fontsize{45}{50}\selectfont]
+      at ([xshift=22mm,yshift=-34mm]current page.north west) {复习资料};
+    \node[anchor=north west,text=white,font=\sffamily\fontsize{12}{16}\selectfont]
+      at ([xshift=24mm,yshift=-57mm]current page.north west) {Linear Algebra Review Notes};
+    \node[anchor=north west,text=white,font=\sffamily\fontsize{15}{20}\selectfont]
+      at ([xshift=137mm,yshift=-25mm]current page.north west) {$\begin{vmatrix}a&b\\ c&d\end{vmatrix}=ad-bc$};
+    \node[anchor=north west,text=white,font=\sffamily\fontsize{10}{14}\selectfont]
+      at ([xshift=135mm,yshift=-47mm]current page.north west) {按 lec1 至 lec12 顺序整理};
+  \end{tikzpicture}\par
+}

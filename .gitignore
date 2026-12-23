@@ -1,0 +1,22 @@
+# Original reference materials (kept locally only)
+source_pdf/
+source/
+
+# Local build intermediates and caches
+work/
+tools/node_modules/
+latex/chapters/
+latex/compact_chapters/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+latex/main.pdf
+latex/main_compact.pdf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
