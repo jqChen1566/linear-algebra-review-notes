@@ -17,6 +17,7 @@
 5. `线性代数复习资料.rar` 为 RAR 7 格式交付包（1317471 字节，约 1.3 MB），含 PDF、DOCX、HTML、Markdown 四种成品与 `README.md`，`Rar.exe t` 完整性测试通过；精简版另打包为 `线性代数复习资料（精简版）.rar`（748592 字节），含精简版四种成品与 `README.md`。
 6. 核验脚本 `scripts/check_deliverables.py` 输出 `ALL_CHECKS_PASSED`；Word 目录域设置 `updateFields`，打开时更新目录。
 7. 新增精简版：源文件位于 `content_compact/`（14 个文件：导读、12 讲、附录高频易错点速查），每讲含核心知识、公式与判定、方法步骤、1 道典型例题与易错清单，覆盖 12 讲全部知识点；根目录成品为 `线性代数复习资料（精简版）.md`（29167 字符，51.0 KB）、`.html`（1457 KB，14 个区块，761 处 KaTeX 公式，49 个提示框）、`.pdf`（30 页，A4，0 错误、0 Overfull hbox）、`.docx`（44 KB，14 个一级标题，761 个 OMML 公式，LibreOffice 渲染 33 页）；精简版 RAR 为 `线性代数复习资料（精简版）.rar`（748592 字节），含四种精简版成品与 `README.md`。
+8. 已上传 GitHub 公开仓库 `https://github.com/jqChen1566/linear-algebra-review-notes`（main 分支，首次提交 `2a6cb01`），共 59 个受版本控制文件：详细版与精简版的源文件、脚本、LaTeX 总控与版式、四种成品、RAR、README、LICENSE 与项目文档；`source_pdf/`、`source/`、`work/`、`tools/node_modules/`、生成的 LaTeX 章节片段与编译中间件均通过 `.gitignore` 排除，未上传原始参考课件与转换产物。
 
 ## 二、目录与入口
 
@@ -67,5 +68,6 @@
 | 2026-12-22 | 打包 `线性代数复习资料.rar`，RAR 完整性测试通过。 |
 | 2026-12-23 | 逐讲审计课件覆盖情况，补充课程信息、引例与全部遗漏例题、课堂练习、课后补充题、证明细节及附录 C；重建四版本（MD 130942 字符、HTML 3116 处公式、PDF 109 页、DOCX 3116 个 OMML 公式），浏览器与 `check_deliverables.py` 核验通过，更新 RAR（1317113 字节）。 |
 | 2026-12-23 | 新增覆盖全部知识点但大幅精简的“精简版”：`content_compact/` 14 个源文件，重建精简版 MD（29167 字符）、HTML（761 处公式、49 个提示框）、PDF（30 页）、DOCX（761 个 OMML 公式，LibreOffice 渲染 33 页），`check_deliverables.py --compact` 输出 `ALL_CHECKS_PASSED`，生成 `线性代数复习资料（精简版）.rar`（748592 字节）并更新 README 与详细版 RAR。 |
+| 2026-12-23 | 初始化 Git 仓库并上传 GitHub 公开仓库 `linear-algebra-review-notes`（main 分支）；通过 `.gitignore` 排除原始参考课件与转换产物，提交 59 个文件并核对远端树无 `source_pdf/`、`source/`、`work/`、`tools/node_modules/` 等目录。 |
 | 2026-12-23 | 按全覆盖要求逐讲审计并补齐课件课程信息、引例、全部例题/课堂练习/课后补充题与证明细节，新增附录C课件课后习题索引；重建四版本（MD 130942字符、HTML 3116处公式、PDF 109页、DOCX 3116个OMML公式），check_deliverables.py输出ALL_CHECKS_PASSED，更新RAR（1317113字节）并通过完整性测试。 |
 | 2026-12-23 | 新增覆盖全部知识点但精简的精简版：content_compact/ 14个源文件，每讲保留核心知识、公式与判定、方法步骤、1道典型例题与易错清单；重建精简版 MD 29167字符、HTML 761处公式、PDF 30页、DOCX 761个OMML公式（LibreOffice 33页），check_deliverables.py --compact 通过，生成精简版RAR（748592字节）；同步更新README与详细版RAR。 |
