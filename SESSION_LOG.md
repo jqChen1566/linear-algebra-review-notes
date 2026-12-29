@@ -6,7 +6,7 @@
 
 **目标**：按 lec1 至 lec12 顺序整理线性代数复习资料，全覆盖课件内容，并提供 Markdown、HTML、Word 与 LaTeX PDF 四种版本及 RAR 交付包。
 **当前阶段**：已完成全量覆盖补充、四版本重建与 RAR 更新。
-**下一步**：无进行中任务；后续修订按 README 重建、核验并提交推送 GitHub
+**下一步**：无进行中任务；后续修订按README重建、核验并推送GitHub
 
 ### 核心结论（可追溯）
 
@@ -73,3 +73,4 @@
 | 2026-12-23 | 按全覆盖要求逐讲审计并补齐课件课程信息、引例、全部例题/课堂练习/课后补充题与证明细节，新增附录C课件课后习题索引；重建四版本（MD 130942字符、HTML 3116处公式、PDF 109页、DOCX 3116个OMML公式），check_deliverables.py输出ALL_CHECKS_PASSED，更新RAR（1317113字节）并通过完整性测试。 |
 | 2026-12-23 | 新增覆盖全部知识点但精简的精简版：content_compact/ 14个源文件，每讲保留核心知识、公式与判定、方法步骤、1道典型例题与易错清单；重建精简版 MD 29167字符、HTML 761处公式、PDF 30页、DOCX 761个OMML公式（LibreOffice 33页），check_deliverables.py --compact 通过，生成精简版RAR（748592字节）；同步更新README与详细版RAR。 |
 | 2026-12-23 | 已上传 GitHub 公开仓库 https://github.com/jqChen1566/linear-algebra-review-notes（main，最新提交 8926e2d）；通过 .gitignore 排除 source_pdf、source、work、tools/node_modules 与生成的章节/编译中间件，上传详细版与精简版源文件、脚本、LaTeX 版式、四种成品、RAR、README、LICENSE 与项目文档；远端树核验无原始参考资料。 |
+| 2026-12-29 | 按补充课件新增第13讲《相似矩阵与矩阵对角化》，核对新lec12哈希与原版一致；详细版与精简版同步新增特征值性质、相似/合同/等价、可对角化判定、实对称矩阵正交对角化与矩阵幂，更新前言、附录A/C与索引。重建四版本并核验通过：详细版MD 144391字符、HTML 3511处公式、PDF 118页、DOCX 3511个OMML公式；精简版MD 33157字符、HTML 883处公式、PDF 33页、DOCX 883个OMML公式；RAR已更新。GitHub提交486b653已推送main。 |
