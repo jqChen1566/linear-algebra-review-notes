@@ -18,6 +18,7 @@
 6. 核验脚本 `scripts/check_deliverables.py` 输出 `ALL_CHECKS_PASSED`；Word 目录域设置 `updateFields`，打开时更新目录。
 7. 精简版：源文件位于 `content_compact/`（15 个文件：导读、13 讲、附录高频易错点速查），每讲含核心知识、公式与判定、方法步骤、1 道典型例题与易错清单，覆盖 13 讲全部知识点；根目录成品为 `线性代数复习资料（精简版）.md`（33157 字符，57.5 KB）、`.html`（1598 KB，15 个区块，883 处 KaTeX 公式，53 个提示框）、`.pdf`（33 页，A4，0 错误、0 Overfull hbox）、`.docx`（48 KB，15 个一级标题，883 个 OMML 公式，LibreOffice 渲染 37 页）；精简版 RAR 含四种精简版成品与 `README.md`。
 8. 已上传 GitHub 公开仓库 `https://github.com/jqChen1566/linear-algebra-review-notes`（main 分支）：详细版与精简版的源文件、脚本、LaTeX 总控与版式、四种成品、RAR、README、LICENSE 与项目文档；`source_pdf/`、`source/`、`work/`、`tools/node_modules/`、生成的 LaTeX 章节片段与编译中间件均通过 `.gitignore` 排除，未上传原始参考课件与转换产物。2026-12-29 补充 `lec13_c5-相似矩阵与矩阵对角化.pdf` 后已重建全部成品并推送新提交。
+9. GitHub Release `v1.0`（tag `v1.0`，发布地址 `https://github.com/jqChen1566/linear-algebra-review-notes/releases/tag/v1.0`）附带 10 个发布资产：详细版与精简版的 PDF、DOCX、HTML、Markdown、RAR，覆盖第 13 讲相似矩阵与矩阵对角化更新后的完整资料。
 
 ## 二、目录与入口
 
