@@ -18,7 +18,7 @@ REF = os.path.join(WORK, "reference.docx")
 RAW_DOCX = os.path.join(WORK, "docx_raw_compact.docx" if COMPACT else "docx_raw.docx")
 FINAL = os.path.join(ROOT, "线性代数复习资料（精简版）.docx" if COMPACT else "线性代数复习资料.docx")
 DOC_TITLE = "线性代数复习资料（精简版）" if COMPACT else "线性代数复习资料"
-DOC_SUBTITLE = "全知识点覆盖 · 核心定义 · 公式定理 · 方法步骤 · 典型例题 · 易错清单" if COMPACT else "按 lec1 至 lec12 顺序整理 · 知识点要点 · 公式与定理 · 例题精讲 · 自测训练"
+DOC_SUBTITLE = "全知识点覆盖 · 核心定义 · 公式定理 · 方法步骤 · 典型例题 · 易错清单" if COMPACT else "按 lec1 至 lec13 顺序整理 · 知识点要点 · 公式与定理 · 例题精讲 · 自测训练"
 os.makedirs(WORK, exist_ok=True)
 
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
@@ -38,6 +38,7 @@ LECTURES = [
     (10, "lec10.md", "最大无关组与秩"),
     (11, "lec11.md", "向量空间与解的结构"),
     (12, "lec12.md", "向量内积与矩阵特征值"),
+    (13, "lec13.md", "相似矩阵与矩阵对角化"),
 ]
 
 BOX_STYLES = {

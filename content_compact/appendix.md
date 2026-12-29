@@ -18,6 +18,7 @@
 | 第 10 讲 | 最大无关组取原矩阵的主元列；行秩等于列秩；$R(AB)\le\min\{R(A),R(B)\}$；$AB=O\Rightarrow R(A)+R(B)\le n$ |
 | 第 11 讲 | $B=AP$、$x=Py$、$y=P^{-1}x$；$\dim S=n-R(A)$；非齐次通解 $=$ 特解 $+$ 导出组通解；实矩阵 $R(A^{\mathrm{T}}A)=R(A)$ |
 | 第 12 讲 | 内积 $x^{\mathrm{T}}y$ 是数；正交向量组非零且线性无关；施密特正交化分母为 $\|\beta_j\|^2$；特征向量非零；$\sum\lambda_i=\operatorname{tr}(A)$，$\prod\lambda_i=|A|$ |
+| 第 13 讲 | 不同特征值的特征向量线性无关；同一重特征值要有 $k$ 个线性无关特征向量需 $R(A-\lambda E)=n-k$；实对称矩阵不同特征值特征向量正交；$P^{-1}AP=\Lambda$ 列与对角元次序一致 |
 
 ## 二、核心判定速查
 
@@ -31,5 +32,7 @@
 - Cramer：$D\neq0$ 时 $x_j=D_j/D$；齐次组 $D=0$ 有非零解。
 - 范德蒙德：$D_n=\prod_{j<i}(x_i-x_j)$。
 - 正交：$Q^{\mathrm{T}}Q=E\iff Q^{-1}=Q^{\mathrm{T}}$，$|Q|=\pm1$；施密特正交化后单位化。
-- 特征值：$|A-\lambda E|=0$ 求 $\lambda$；$(A-\lambda E)x=0$ 求特征向量；$\sum\lambda_i=\operatorname{tr}(A)$，$\prod\lambda_i=|A|$。
+- 特征值：$|A-\lambda E|=0$ 求 $\lambda$；$(A-\lambda E)x=0$ 求特征向量；$\sum\lambda_i=\operatorname{tr}(A)$，$\prod\lambda_i=|A|$；$\varphi(A)$ 的特征值为 $\varphi(\lambda)$，$A^{-1}$ 为 $1/\lambda$，$A^{*}$ 为 $|A|/\lambda$。
+- 相似与对角化：$P^{-1}AP=B$；$A$ 可对角化 $\iff$ 有 $n$ 个线性无关特征向量；重根 $\lambda$（$k$ 重）需 $R(A-\lambda E)=n-k$；$A=P\Lambda P^{-1}\Rightarrow A^m=P\Lambda^mP^{-1}$。
+- 实对称矩阵：存在正交矩阵 $P$ 使 $P^{\mathrm{T}}AP=P^{-1}AP=\Lambda$；不同特征值的特征向量正交；同一重特征值的特征向量作施密特正交化后全部单位化。
 :::

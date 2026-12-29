@@ -31,12 +31,13 @@ CHAPTER_TITLES = {
     10: ("lec10.md", "最大无关组与秩"),
     11: ("lec11.md", "向量空间与解的结构"),
     12: ("lec12.md", "向量内积与矩阵特征值"),
+    13: ("lec13.md", "相似矩阵与矩阵对角化"),
 }
 
 INPUTS = [
     ("frontmatter.md", "front"),
 ] + [
-    (CHAPTER_TITLES[i][0], "lec%02d" % i) for i in range(1, 13)
+    (CHAPTER_TITLES[i][0], "lec%02d" % i) for i in range(1, 14)
 ] + ([
     ("appendix.md", "appendix"),
 ] if COMPACT else [
@@ -530,18 +531,18 @@ def build():
         meta_desc = "全知识点覆盖的线性代数复习资料（精简版），含核心定义、定理、公式、方法、典型例题与易错清单。"
         hero_kicker = "Linear Algebra · Concise Edition"
         hero_title = "线性代数复习资料<span>精简版 · 全知识点速查</span>"
-        hero_desc = "按十二份课程课件顺序压缩整理，保留全部知识点、核心公式与判定方法，每讲配典型例题与易错清单。"
+        hero_desc = "按十三份课程课件顺序压缩整理，保留全部知识点、核心公式与判定方法，每讲配典型例题与易错清单。"
         hero_chips = "<span>核心定义</span><span>公式定理</span><span>方法步骤</span><span>典型例题</span><span>易错清单</span><span>高频速查</span>"
         stat_labels = ("讲正文", "处公式", "道典型例题", "个提示框")
         footer_text = "线性代数复习资料（精简版） · 全知识点覆盖 · 公式由 KaTeX 静态渲染，可离线阅读"
     else:
-        meta_desc = "按 lec1 至 lec12 顺序整理的线性代数复习资料，含知识点、公式、例题与自测。"
+        meta_desc = "按 lec1 至 lec13 顺序整理的线性代数复习资料，含知识点、公式、例题与自测。"
         hero_kicker = "Linear Algebra · Review Notes"
-        hero_title = "线性代数复习资料<span>按 lec1 至 lec12 顺序整理</span>"
-        hero_desc = "以十二份课程课件为范围依据，按讲梳理概念、定理、公式、例题与易错点，附本讲自测、公式速查与综合自测卷。"
+        hero_title = "线性代数复习资料<span>按 lec1 至 lec13 顺序整理</span>"
+        hero_desc = "以十三份课程课件为范围依据，按讲梳理概念、定理、公式、例题与易错点，附本讲自测、公式速查与综合自测卷。"
         hero_chips = "<span>知识点要点</span><span>公式与定理</span><span>方法与步骤</span><span>例题精讲</span><span>易错提醒</span><span>自测训练</span>"
         stat_labels = ("讲正文", "处公式", "道例题", "个提示框")
-        footer_text = "线性代数复习资料 · 依据课程课件 lec1—lec12 整理 · 公式由 KaTeX 静态渲染，可离线阅读"
+        footer_text = "线性代数复习资料 · 依据课程课件 lec1—lec13 整理 · 公式由 KaTeX 静态渲染，可离线阅读"
 
     katex_css = build_katex_css()
     html_out = """<!DOCTYPE html>
@@ -558,7 +559,7 @@ def build():
 <div class="progress" id="progress"></div>
 <header class="topbar">
   <button class="icon-btn" id="menuBtn" aria-label="打开目录">☰</button>
-  <div class="brand"><span class="brand-mark">λ</span><span>%s</span><span class="full" style="color:var(--muted);font-weight:400;font-size:12px">· lec1—lec12</span></div>
+  <div class="brand"><span class="brand-mark">λ</span><span>%s</span><span class="full" style="color:var(--muted);font-weight:400;font-size:12px">· lec1—lec13</span></div>
   <div class="top-actions">
     <div class="search-box">
       <input id="searchInput" type="search" placeholder="搜索知识点 / 标题（按 / 聚焦）" autocomplete="off">

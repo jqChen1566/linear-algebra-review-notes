@@ -199,3 +199,19 @@ $$
 - 对角矩阵、上（下）三角矩阵的特征值为主对角线元素。
 - 若 $\lambda_1,\ldots,\lambda_n$ 为全部特征值（计重数），则 $\sum\lambda_i=\operatorname{tr}(A)$，$\prod\lambda_i=|A|$。
 :::
+
+## 第13讲 相似矩阵与矩阵对角化
+
+::: {.formula title="特征值性质、相似与对角化"}
+- 若 $Ap=\lambda p\ (p\neq0)$，则 $A^kp=\lambda^kp$，$\varphi(A)p=\varphi(\lambda)p$；$A$ 可逆时 $A^{-1}p=\frac1\lambda p$，$A^{*}$ 对应特征值为 $|A|/\lambda$。
+- 互不相同特征值对应的特征向量线性无关；属于不同特征值的特征向量之和一般不是特征向量。
+- 相似：$P^{-1}AP=B$；合同：$C^{\mathrm{T}}AC=B$；等价：$PAQ=B$。相似、合同都是等价关系的特殊情形；相似矩阵有相同特征多项式、特征值、迹与行列式。
+- $n$ 阶方阵 $A$ 可对角化 $\iff A$ 有 $n$ 个线性无关特征向量 $\iff$ 每个 $k_i$ 重特征值 $\lambda_i$ 满足 $R(A-\lambda_iE)=n-k_i$。
+- 对角化：$P=(p_1,\ldots,p_n)$，$P^{-1}AP=\Lambda=\operatorname{diag}(\lambda_1,\ldots,\lambda_n)$，列与对角元次序一致；$A^m=P\Lambda^mP^{-1}$。
+- 实对称矩阵特征值为实数，不同特征值的特征向量正交；存在正交矩阵 $P$ 使
+$$
+P^{-1}AP=P^{\mathrm{T}}AP=\Lambda.
+$$
+- 实对称矩阵正交对角化：求各特征值的特征向量；同一重特征值内部施密特正交化；全部单位化，按列排成正交矩阵 $P$。若只求相似对角化，可省略同特征值内部正交化与单位化。
+- $m$ 重实对称特征值 $\lambda$ 满足 $R(A-\lambda E)=n-m$，对应恰有 $m$ 个线性无关特征向量。
+:::

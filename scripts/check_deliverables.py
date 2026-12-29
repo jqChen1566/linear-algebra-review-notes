@@ -32,6 +32,7 @@ LECTURES = [
     "最大无关组与秩",
     "向量空间与解的结构",
     "向量内积与矩阵特征值",
+    "相似矩阵与矩阵对角化",
 ]
 REQUIRED_SECTIONS = ["学习目标", "知识地图", "例题精讲", "易错提醒", "本讲自测", "参考答案与提示"]
 
@@ -49,14 +50,14 @@ def check_md():
     if COMPACT:
         assert "## 附录 高频易错点速查" in s
         assert s.count("$$") % 2 == 0
-        assert s.count("> **例 ") == 12, s.count("> **例 ")
-        return "md chars=%d lectures=12 appendices=1 examples=12" % len(s)
+        assert s.count("> **例 ") == 13, s.count("> **例 ")
+        return "md chars=%d lectures=13 appendices=1 examples=13" % len(s)
     assert "## 附录A 核心公式与定理速查" in s and "## 附录B 期末综合自测卷" in s and "## 附录C 课件课后习题索引" in s
     for sec in REQUIRED_SECTIONS:
-        assert s.count("### " + sec) >= 12, "missing section " + sec
+        assert s.count("### " + sec) >= 13, "missing section " + sec
     assert s.count("$$") % 2 == 0
-    assert s.count("> **例 ") == 67, s.count("> **例 ")
-    return "md chars=%d lectures=12 appendices=3 examples=67" % len(s)
+    assert s.count("> **例 ") == 73, s.count("> **例 ")
+    return "md chars=%d lectures=13 appendices=3 examples=73" % len(s)
 
 
 def check_html():
@@ -64,22 +65,22 @@ def check_html():
     assert "@@MATH" not in s and ":::" not in s and "$$" not in s
     doc = html.fromstring(s)
     sections = doc.xpath('//section[@class="doc"]')
-    expected_docs = 14 if COMPACT else 18
+    expected_docs = 15 if COMPACT else 19
     assert len(sections) == expected_docs, len(sections)
     h1 = [x.text_content().strip() for x in doc.xpath('//section[@class="doc"]/h1')]
     for i, title in enumerate(LECTURES, 1):
         assert ("第%d讲 %s" % (i, title)) in h1, (i, title)
     if COMPACT:
         assert "附录 高频易错点速查" in h1
-        expect_callouts, expect_tables, expect_katex = 49, 2, 761
+        expect_callouts, expect_tables, expect_katex = 53, 2, 883
     else:
         assert "附录C 课件课后习题索引" in h1
-        expect_callouts, expect_tables, expect_katex = 133, 4, 3116
+        expect_callouts, expect_tables, expect_katex = 146, 4, 3511
     katex_count = len(doc.xpath('//*[contains(concat(" ", normalize-space(@class), " "), " katex ")]'))
     callouts = len(doc.xpath('//*[contains(concat(" ", normalize-space(@class), " "), " callout ")]'))
     tables = len(doc.xpath("//table"))
     groups = len(doc.xpath('//details[@class="chap-group"]'))
-    assert groups == 12 and tables == expect_tables and callouts == expect_callouts and katex_count == expect_katex, (groups, tables, callouts, katex_count)
+    assert groups == 13 and tables == expect_tables and callouts == expect_callouts and katex_count == expect_katex, (groups, tables, callouts, katex_count)
     search = re.search(r"window\.__SEARCH_DATA__=(\[.*?\]);", s, flags=re.S)
     assert search, "search data missing"
     return "html KB=%.0f docs=%d katex=%d callouts=%d tables=%d" % (len(s.encode("utf-8")) / 1024, len(sections), katex_count, callouts, tables)
@@ -104,8 +105,8 @@ def check_docx():
     for sid in ["KeypointsBox", "FormulaBox", "MethodBox", "ExampleBox", "CautionBox", "NoteBox"]:
         assert ('w:styleId="%s"' % sid) in styles, sid
     headings = root.xpath('//w:p[w:pPr/w:pStyle/@w:val="Heading1"]', namespaces=ns)
-    expect_headings = 14 if COMPACT else 18
-    expect_omath = 761 if COMPACT else 3116
+    expect_headings = 15 if COMPACT else 19
+    expect_omath = 883 if COMPACT else 3511
     assert len(headings) == expect_headings, len(headings)
     omath = len(root.xpath("//m:oMath", namespaces=ns))
     assert omath >= expect_omath, omath

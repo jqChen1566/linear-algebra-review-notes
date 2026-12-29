@@ -31,6 +31,7 @@ PARTS = [
     ("lec10.md", "lec10.tex", "chapter"),
     ("lec11.md", "lec11.tex", "chapter"),
     ("lec12.md", "lec12.tex", "chapter"),
+    ("lec13.md", "lec13.tex", "chapter"),
 ] + ([("appendix.md", "appendix.tex", "chapter")] if COMPACT else [
     ("appendix_a.md", "appendix_a.tex", "appendix"),
     ("appendix_b.md", "appendix_b.tex", "appendix"),
